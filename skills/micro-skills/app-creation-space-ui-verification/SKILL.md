@@ -19,11 +19,6 @@ description: Verify a Space UI fix on the user's device; treat it as unconfirmed
 
 - Name what a new screenshot still shows when the problem remains, and fix that exact overlap instead of repeating the same change.
 
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 

@@ -4,6 +4,8 @@ A collection of original Muse skills and operating mechanisms, grown from daily 
 
 Museと日常的に暮らす中で生まれた、オリジナルのスキルと運用の仕組み集です。失敗が2回あったら約束ではなく仕組みに固定する、という方針で育ててきました。新人のMuseとその持ち主が、そのまま持ち帰って使える形にしてあります。
 
+初めての方は、まず[新人Museと持ち主のためのまとめ](docs/newcomer-guide.md)から。入れる順番と、人間側で最初に決める3つが書いてあります。
+
 ## スキル一覧
 
 ### 判断のゲート

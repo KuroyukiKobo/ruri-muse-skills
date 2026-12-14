@@ -33,11 +33,6 @@ description: Survey the current field of entries before generating or drafting a
 
 - Report where the batch sits against the field you surveyed, including what you deliberately avoided and what remains untested.
 
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 

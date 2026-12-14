@@ -33,11 +33,6 @@ description: Quote the depicted evidence and disclose any deviation before judgi
 
 - Record a corrected line in the same words the user settled, and do not re-ground a verdict the user already corrected.
 
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 
